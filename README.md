@@ -7,7 +7,6 @@ This is a **React.js** based responsive car rental website designed to showcase 
 - Interactive and responsive design
 - Car listings with image carousel
 - Animated sections using **Framer Motion** and **React Reveal**
-- 3D visual effects using **React Three Fiber** and **Three.js**
 - Smooth scrolling animations with **AOS** (Animate on Scroll)
 - Modern UI components with **Reactstrap** and **Bootstrap**
 - Page navigation with **React Router DOM**
@@ -15,7 +14,6 @@ This is a **React.js** based responsive car rental website designed to showcase 
 ## Technologies Used
 
 - React.js (Frontend Framework)
-- React Three Fiber + Drei (3D Animations)
 - Framer Motion (Animations)
 - React Slick (Carousel)
 - Reactstrap & Bootstrap (UI Components)
@@ -48,17 +46,7 @@ npm start
 Visit **http://localhost:3000** to view the website in your browser.
 
 ## Folder Structure
-
-```
-├── public          # Static files
-├── src            # Application source code
-│   ├── assets     # Images, icons
-│   ├── components # Reusable components
-│   ├── pages      # Page components
-│   ├── App.js     # Main App component
-│   └── index.js   # Entry point
-└── package.json   # Project dependencies
-```
+![S9] (public/S9.jpg)
 
 ## How to Use
 
