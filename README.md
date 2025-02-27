@@ -70,4 +70,4 @@ Contributions are welcome! Feel free to submit pull requests or open issues.
 ![S5](public/S5.jpg)
 ![S6](public/S6.jpg)
 ![S7](public/S8.jpg)
-![S9](public/S9.jpg)
+![S8](public/S8.jpg)
