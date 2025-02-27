@@ -1,70 +1,85 @@
-# Getting Started with Create React App
+# React Car Rental Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a **React.js** based responsive car rental website designed to showcase and rent cars with smooth animations, interactive UI, and modern design.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Interactive and responsive design
+- Car listings with image carousel
+- Animated sections using **Framer Motion** and **React Reveal**
+- 3D visual effects using **React Three Fiber** and **Three.js**
+- Smooth scrolling animations with **AOS** (Animate on Scroll)
+- Modern UI components with **Reactstrap** and **Bootstrap**
+- Page navigation with **React Router DOM**
 
-### `npm start`
+## Technologies Used
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React.js (Frontend Framework)
+- React Three Fiber + Drei (3D Animations)
+- Framer Motion (Animations)
+- React Slick (Carousel)
+- Reactstrap & Bootstrap (UI Components)
+- AOS (Scroll Animations)
+- React Router DOM (Routing)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Installation
 
-### `npm test`
+Follow these steps to run the project locally:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 1. Clone the Repository
 
-### `npm run build`
+```bash
+git clone https://github.com/devmuhib/React-Car-Rental-Website.git
+cd React-Car-Rental-Website
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 2. Install Dependencies
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+npm install
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 3. Start the Development Server
 
-### `npm run eject`
+```bash
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Visit **http://localhost:3000** to view the website in your browser.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Folder Structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```
+├── public          # Static files
+├── src            # Application source code
+│   ├── assets     # Images, icons
+│   ├── components # Reusable components
+│   ├── pages      # Page components
+│   ├── App.js     # Main App component
+│   └── index.js   # Entry point
+└── package.json   # Project dependencies
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## How to Use
 
-## Learn More
+1. Browse available cars.
+2. View car details with smooth animations.
+3. Navigate between pages using the navbar.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Dependencies
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+All dependencies are listed in the **package.json** file.
 
-### Code Splitting
+## Contributing
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Contributions are welcome! Feel free to submit pull requests or open issues.
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## Screenshots 
+![S1] (public/S1.jpg)
+![S2] (public/S2.jpg)
+![S3] (public/S3.jpg)
+![S4] (public/S4.jpg)
+![S5] (public/S5.jpg)
+![S6] (public/S6.jpg)
+![S7] (public/S8.jpg)
+![S9] (public/S9.jpg)
