@@ -1,0 +1,15 @@
+.payment label {
+  font-weight: 600;
+  color: #e29001;
+  font-size: 1.2rem;
+  
+}
+
+.payment button {
+  padding: 8px 15px;
+  border-radius: 5px;
+  background: #e20707;
+  color: #fff;
+  border: none;
+  outline: none;
+}
