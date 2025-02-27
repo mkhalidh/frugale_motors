@@ -46,7 +46,7 @@ npm start
 Visit **http://localhost:3000** to view the website in your browser.
 
 ## Folder Structure
-![S9] (public/S9.jpg)
+![S9](public/S9.jpg)
 
 ## How to Use
 
@@ -63,11 +63,11 @@ All dependencies are listed in the **package.json** file.
 Contributions are welcome! Feel free to submit pull requests or open issues.
 
 ## Screenshots 
-![S1] (public/S1.jpg)
-![S2] (public/S2.jpg)
-![S3] (public/S3.jpg)
-![S4] (public/S4.jpg)
-![S5] (public/S5.jpg)
-![S6] (public/S6.jpg)
-![S7] (public/S8.jpg)
-![S9] (public/S9.jpg)
+![S1](public/S1.jpg)
+![S2](public/S2.jpg)
+![S3](public/S3.jpg)
+![S4](public/S4.jpg)
+![S5](public/S5.jpg)
+![S6](public/S6.jpg)
+![S7](public/S8.jpg)
+![S9](public/S9.jpg)
