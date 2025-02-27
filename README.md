@@ -45,8 +45,6 @@ npm start
 
 Visit **http://localhost:3000** to view the website in your browser.
 
-## Folder Structure
-![S9](public/S9.jpg)
 
 ## How to Use
 
